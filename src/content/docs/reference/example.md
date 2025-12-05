@@ -1,11 +1,11 @@
 ---
-title: Example Reference
-description: A reference page in my new Starlight docs site.
+title: リファレンスのサンプル
+description: 新しいStarlightドキュメントサイトのリファレンスページ。
 ---
 
-Reference pages are ideal for outlining how things work in terse and clear terms.
-Less concerned with telling a story or addressing a specific use case, they should give a comprehensive outline of what you're documenting.
+リファレンスページは、物事の仕組みを簡潔かつ明確に説明するのに最適です。
+物語を語ったり特定のユースケースに対処することにあまり関心がないため、文書化している内容の包括的な概要を提供する必要があります。
 
-## Further reading
+## さらなる読み物
 
-- Read [about reference](https://diataxis.fr/reference/) in the Diátaxis framework
+- Diátxisフレームワークの[リファレンスについて](https://diataxis.fr/reference/)を読む

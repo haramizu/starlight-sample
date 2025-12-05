@@ -5,27 +5,48 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-	integrations: [
-		starlight({
-			title: 'Docs with Tailwind',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
-			sidebar: [
-				{
-					label: 'Guides',
-					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
-					],
-				},
-				{
-					label: 'Reference',
-					autogenerate: { directory: 'reference' },
-				},
-			],
-			customCss: ['./src/styles/global.css'],
-		}),
-	],
-	vite: {
-		plugins: [tailwindcss()],
-	},
+  site: "https://haramizu-starlight-sample.vercel.app",
+  integrations: [
+    starlight({
+      title: "Docs with Tailwind",
+      social: [
+        {
+          icon: "github",
+          label: "GitHub",
+          href: "https://github.com/haramizu/starlight-sample",
+        },
+      ],
+      defaultLocale: "root",
+      locales: {
+        root: {
+          label: "日本語",
+          lang: "ja",
+        },
+        en: {
+          label: "English",
+          lang: "en",
+        },
+      },
+      sidebar: [
+        {
+          label: "ガイド",
+          translations: {
+            en: "Guides",
+          },
+          autogenerate: { directory: "guides" },
+        },
+        {
+          label: "参照",
+          translations: {
+            en: "References",
+          },
+          autogenerate: { directory: "reference" },
+        },
+      ],
+      customCss: ["./src/styles/global.css"],
+    }),
+  ],
+  vite: {
+    plugins: [tailwindcss()],
+  },
 });

@@ -1,11 +1,11 @@
 ---
-title: Example Guide
-description: A guide in my new Starlight docs site.
+title: ガイドのサンプル
+description: 新しいStarlightドキュメントサイトのガイド。
 ---
 
-Guides lead a user through a specific task they want to accomplish, often with a sequence of steps.
-Writing a good guide requires thinking about what your users are trying to do.
+ガイドは、ユーザーが達成したい特定のタスクを通じて導くもので、通常は一連のステップを伴います。
+良いガイドを書くには、ユーザーが何をしようとしているのかを考える必要があります。
 
-## Further reading
+## さらなる読み物
 
-- Read [about how-to guides](https://diataxis.fr/how-to-guides/) in the Diátaxis framework
+- Diátxisフレームワークの[ハウツーガイドについて](https://diataxis.fr/how-to-guides/)を読む
